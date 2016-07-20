@@ -1,7 +1,6 @@
-# Settings #
 These variables control the generation CSS for the EZPZ grid and can be set to your own preferred values.
 
-## Mandatory ##
+# Mandatory #
 
 ```
 $ezpz-auto-generate
@@ -59,7 +58,7 @@ The breakpoint names and sizes that will be used to generate responsive classes 
 
 Default: **'tiny': 25rem, 'small': 37.5rem, 'medium': 60rem, 'large': 90rem**
 
-## Optional ##
+# Optional #
 These optional settings add more functionality to the EZPZ grid, but are disabled by default to reduce CSS file size. Simply set any of these variables to **true** to add the feature(s) to the grid. Keep in mind that enabling these settings might significantly increase the size of your CSS file. These settings are only used if ```$ezpz-auto-generate``` is set to true.
 
 ```
